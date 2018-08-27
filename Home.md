@@ -47,3 +47,4 @@ MusicPlay 通过将简谱以直观的方式输入计算机，通过串口(USB转
     },`
 
 其中 “rtttl”为 RTTTL格式信息，“c=”新增内容，为歌曲的调式。发送数据到设备的时候将上面四个信息组成一个字符串，每个信息以'\n'结尾，MusicPlay Devicce通过'\n'判断每串信息的结束。
+Releases中的“MusicPlay.rar”文件为打包好的 MusicPlay上位机与 MusicPlay Device下位机代码，并且包含编译好的程序，可解压直接运行。并且其中包含编译好的 bootloader二进制文件， bootloader烧录地址为 "0x08000000",MCU 为STM32F03C8T6。
